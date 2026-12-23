@@ -31,6 +31,13 @@ Combines a strong results-driven approach with **advanced analytical and technic
 
 ### PROFESSIONAL EXPERIENCE
 
+#### **Filosofía Animal S.A. (Filan Unit)** | *B2B Business Developer (Distributor Channel)*
+*October 2026 – Present*
+- **Distributor channel buildout:** Built and scaled from scratch the wholesale distributor channel for natural dehydrated snacks (treats and chews approved by Senasa), following 1.5 years of brand validation, structuring the Filan → distributors → points of sale → end consumer chain nationwide.
+- **Outbound prospecting & acquisition:** Screened, contacted, and cold-called **208 leads** (195 cold-originated), onboarding **9 active distributors** in two and a half months.
+- **Onboarding methodology & 90-day plan:** Designed and secured internal approval for A/B/C tiering, progressive and accelerated onboarding models, penetration (*sell-out*) and repeat-purchase metrics, and a 90-day review cadence.
+- **Sales force enablement:** Created and delivered **9 training sessions** for distributor teams covering the FAB method, retail segmentation, objection handling, and point-of-sale merchandising.
+
 #### **Inti Pet Shop SRL** | *Commercial Director & B2B Account Manager*
 *February 2020 – July 2026*
 * **B2B Account Management & Growth:** Consolidated and segmented an active portfolio of **1,785 corporate and wholesale accounts** nationwide, implementing key customer categorization models and direct communication channels.
