@@ -31,6 +31,13 @@ Combino un perfil orientado a resultados con **herramientas analíticas avanzada
 
 ### EXPERIENCIA LABORAL
 
+#### **Filosofía Animal S.A. (unidad Filan)** | *Desarrollador de negocios B2B (canal distribuidoras)*
+*Octubre 2026 – actualidad*
+- **Construcción del canal de distribuidoras:** Creación y desarrollo desde cero del canal mayorista de distribuidoras para snacks naturales deshidratados (premios y mordedores aprobados por Senasa), tras 1,5 años de validación de marca, articulando la cadena Filan → distribuidoras → puntos de venta → consumidor final a nivel nacional.
+- **Prospección y captación outbound:** Clasificación, contacto y llamado en frío sobre **208 leads** (195 originados en frío), logrando **9 distribuidoras activas** en dos meses y medio.
+- **Metodología de incorporación y plan de 90 días:** Diseño y aprobación interna de clasificación A/B/C, modelos de incorporación progresiva y acelerada, métricas de penetración (*sell out*) y recompra, y cronograma de control a 90 días.
+- **Habilitación comercial de fuerzas de venta:** Elaboración y dictado de **9 capacitaciones** para equipos de distribuidoras sobre método FAB, segmentación de comercios, objeciones y exhibición en punto de venta.
+
 #### **Inti Pet Shop SRL** | *Responsable Comercial & Gestor de Cuentas B2B*
 *Febrero 2020 – Julio 2026*
 * **Desarrollo de Cartera B2B:** Consolidé y segmenté una cartera activa de **1.785 clientes corporativos y mayoristas** a nivel nacional, definiendo estrategias de categorización comercial y canales directos de fidelización.
